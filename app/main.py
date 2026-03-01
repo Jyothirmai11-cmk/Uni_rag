@@ -2,7 +2,7 @@ import re
 import time
 from pydantic import BaseModel
 from dotenv import load_dotenv
-
+from fastapi.middleware.cors import CORSMiddleware
 
 load_dotenv()
 # --- Voice formatting utility ---
@@ -77,7 +77,8 @@ from app.utils import allowed_filetype, now_utc
 from app.routes.eleven_agent import router as eleven_agent_router
 from app.routes.agent_tools import router as agent_tools_router
 import logging
-import os
+
+app = FastAPI()
 
 # Basic configuration for the root logger
 logging.basicConfig(
@@ -87,6 +88,13 @@ logging.basicConfig(
     filemode="a",
 )
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 # Specific logger for this module
 logger = logging.getLogger(__name__)
 
