@@ -1,0 +1,53 @@
+# ------------------------------
+# Python
+# ------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# Logs
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Testing / Coverage
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# Build / Distribution
+build/
+dist/
+*.egg-info/
+
+# Migrations (optional - keep if needed)
+# migrations/
+
+# SQLite DB (if any local db)
+*.sqlite3
+*.db
+
+# Node (if frontend exists inside same repo)
+node_modules/
+.next/
+out/

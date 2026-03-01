@@ -1,0 +1,16 @@
+# rag_fastapi/requirements.txt
+fastapi
+uvicorn
+python-dotenv
+sentence-transformers
+chromadb
+PyPDF2
+python-docx
+pandas
+openpyxl
+beautifulsoup4
+pillow
+pytesseract
+tiktoken
+requests
+pytest
